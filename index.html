@@ -11,7 +11,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,s
 header{background:#22382c;color:white;padding:.8rem max(1rem,calc((100% - 74rem)/2));font:1.5rem Georgia,serif}
 .layout{display:grid;grid-template-columns:12rem minmax(0,1fr);max-width:76rem;margin:auto;padding:2rem 1rem;gap:2.5rem}
 nav{display:grid;align-content:start;gap:.3rem;border-right:1px solid var(--line);padding-right:1rem}
-nav a{display:flex;align-items:center;min-height:44px;padding:.4rem .65rem}nav a[aria-current]{background:var(--wash);font-weight:700}
+nav a{display:flex;align-items:center;min-height:44px;padding:.4rem .65rem}.week-contents{display:flex;flex-wrap:wrap;gap:.2rem;border:0;padding:0;margin:1rem 0}.reading-list li{margin-block:1.2rem}.check{margin-block:1.25rem}.check fieldset{border:1px solid var(--line);margin:0 0 .65rem;padding:.75rem}.check legend{color:var(--ink);font-weight:650}.check label{display:block;padding:.3rem 0}.check-result{min-height:1.6em}nav a[aria-current]{background:var(--wash);font-weight:700}
 h1,h2,h3{font-family:Georgia,serif;line-height:1.14;font-weight:400;overflow-wrap:anywhere}
 h1{font-size:clamp(2.15rem,5vw,3.85rem);max-width:17ch;margin:.12em 0 .45em}h2{font-size:1.75rem;margin:.35em 0}.reader h3{font-size:1.55rem}
 a{color:var(--accent);text-underline-offset:.2em}.label,small,legend{color:var(--muted)}.label{margin:0;font-size:.92rem}
@@ -43,29 +43,97 @@ dialog::backdrop{background:#17251dc0}.status{min-height:1.6em;color:var(--muted
 </nav>
 <main>
 <section id="study" class="reader">
-<p class="label">First seminar · Reading</p>
-<h1 tabindex="-1">Organization of Information and Resources</h1>
+<p class="label">Organization of Information and Resources · Week 1</p>
+<h1 tabindex="-1">What are we describing?</h1>
+<p>When two catalogs describe the same book differently, what would let you decide whether both descriptions are defensible? This week, use two copies of Frederick Douglass’s first autobiography to connect that question to real catalog records.</p>
+<p><strong>Plan on 2½–3½ hours</strong> for the lecture, required packet, checks, and short exercise. The longer assignments are available under <a href="#assignment">Draft</a>.</p>
+<nav class="week-contents" aria-label="Week 1 contents">
+<a href="#description">Opening lecture</a><a href="#packet">Reading packet</a><a href="#checks">Knowledge checks</a><a href="#week-exercise">Short exercise</a>
+</nav>
 <div class="actions"><a id="resume" class="action" hidden>Resume reading</a><a href="#notes">Open notebook</a></div>
+
 <article>
-<p class="label">Passage 1 of 3</p>
-<h2 id="description" tabindex="-1">What does a description describe?</h2>
-<p>A published teaching, a printed edition, and a passage someone copied into a dated notebook can share words while remaining different resources. An edition adds evidence about a particular publication. The copied passage adds evidence about what a reader encountered and chose to record. A later reflection introduces another authorial act. Giving these resources separate identities allows a reader to follow the chain from reflection to quotation to edition.</p>
-<p>Test the description by giving someone a partial quotation and a date. Can they recover the cited passage and identify where the edition was uncertain? A field earns its place when it supports a task or preserves a distinction you would otherwise lose.</p>
+<h2 id="description" tabindex="-1">Opening lecture · What does a description describe?</h2>
+<p>Imagine a reader sends you a quotation attributed to Frederick Douglass’s <cite>Narrative</cite> and asks for a link. Searching the title is easy. Deciding what to send is harder. Do they need a readable transcription, an image of the page they cited, or evidence that a particular phrase appeared in the first edition? The same search can return a useful answer for one of those requests and an inadequate answer for another.</p>
+<p>Robert J. Glushko’s account of organizing systems gives us a way to start. Before deciding which fields to record, ask what resources you are arranging and what interactions that arrangement should support. A course reading list might group different editions under one title so students can find a readable copy. A scholarly edition bibliography might separate them because small differences in publication matter to its readers. Both arrangements can reflect sound judgment. Each should make the step it supports easy and make its limitations visible. <a href="#reading-glushko">Read Glushko §§1.1–1.2</a>.</p>
+<p>The <cite>IFLA Library Reference Model</cite> makes the identity problem more precise. A <em>work</em> is the intellectual or artistic content of a distinct creation. An <em>expression</em> is a particular realization of that work, such as a translation. A <em>manifestation</em> groups the carriers produced according to a shared plan that embodies one or more expressions. An <em>item</em> is an individual example. For our purposes, distinguish Douglass’s autobiography, a particular realization of its text, the Boston publication of 1849, and the copy that an institution digitized. The two editions belong together for broad discovery. Evidence about one copy or edition should have a place of its own. Their records alone give us no basis to certify that every line of text is identical. <a href="#reading-ifla">Read IFLA’s user tasks and entity definitions</a>.</p>
 <div class="actions"><button data-note="description">Add passage note</button><button class="secondary" data-anchor="description">Save reading position</button></div>
 </article>
+
 <article>
-<p class="label">Passage 2 of 3</p>
-<h2 id="classification" tabindex="-1">What changes when we classify?</h2>
-<p>A shared topic hierarchy can bring scattered items together. It can also erase a distinction when it treats related terms as interchangeable. Imagine two traditions each using a term translated as “attention.” A single heading may help with a broad discovery query. A reader investigating one tradition’s account may need the original term, its scope, and the evidence for any relationship to the other term.</p>
-<p>Compare a shared topic heading with tradition-specific labels and documented links. Use one query that benefits from grouping and one that depends on keeping the labels apart. Explain which results became easier to find, which false matches appeared, and whose terminology the labels represent.</p>
+<h2 id="classification" tabindex="-1">Worked example · Two dates, two claims</h2>
+<p>Open the 1849 scan at its title page and then turn to the copyright notice. The title page carries 1849. The notice on the next page names 1845. A field labeled <strong>Date</strong> leaves two careful describers free to enter different values from the same source. One may transcribe the publication year printed on the title page. The other may take the copyright registration year from the notice. Both can point to evidence. Once the record promises a publication date for the represented edition, however, only the first entry answers that specific question. <a href="#reading-douglass">Inspect the two pages</a>.</p>
+<p>A repair begins by naming the entity and the event. Write a field rule such as “Publication year of the print edition represented here. Use the title-page imprint as the primary evidence for this exercise. Record the locator. If the imprint supplies no date, leave the field unknown and explain what evidence you inspected.” If users have a reason to search by copyright date, give that event a separate field. Dublin Core’s <code>issued</code> and <code>dateCopyrighted</code> supply distinct properties. Your local directions still need to tell a cataloger which evidence to use and what to do when it is incomplete. A standard can name the distinction. The documentation must make it usable. <a href="#reading-dcmi">Compare the metadata terms</a>.</p>
+<p>Identifiers pose a similar problem. A catalog record URL locates an institutional description. A page-level link lets a reader inspect evidence inside the scan. A local identifier can keep your record stable if you move it between systems. Put all three into an undifferentiated field and a reader may end up looking at the record for the right volume while still being unable to find the cited page.</p>
 <div class="actions"><button data-note="classification">Add passage note</button><button class="secondary" data-anchor="classification">Save reading position</button></div>
 </article>
+
 <article>
-<p class="label">Passage 3 of 3</p>
-<h2 id="evaluation" tabindex="-1">How would you tell if it worked?</h2>
-<p>Write down the records you expect a query to retrieve before you run it. Use both a known-item task, such as locating a passage given its source, and an exploratory task, such as finding related treatments of a concept. Compare the expected and observed results. A missed item may expose a missing relationship, an incomplete description, or a query word the vocabulary never anticipated.</p>
-<p>Explain one error that your preferred scheme still makes. Assign a plausible cause, change one element, and retry the task. Keep both sets of results so someone else can tell what the change accomplished.</p>
-<div class="actions"><button data-note="evaluation">Add passage note</button><button class="secondary" data-anchor="evaluation">Save reading position</button><a href="#assignment">Open the assignment</a></div>
+<h2 id="evaluation" tabindex="-1">From a good rule to a usable system</h2>
+<p>Test the field by handing the same source and instruction to another describer. If the values differ, ask for their evidence before deciding whose record to change. One discrepancy may expose a vague instruction. A second might expose a missing page. A third might reflect a legitimate choice about whether a resource should be described at the work or edition level. A rule that improves agreement by forcing everyone to guess can make the database more uniform while making the evidence less trustworthy.</p>
+<p>Then test the record as a reader. First try to find a readable version using only the author and title. Now try to identify the 1849 publication and obtain the page showing its imprint. The first task rewards grouping. The second rewards distinctions and resolvable links. These are separate achievements, and this week’s exercise asks you to show the evidence for both. Keep a record of the moment you first guessed what a date or link meant. That moment often points to the field or instruction that needs work.</p>
+<div class="actions"><button data-note="evaluation">Add passage note</button><button class="secondary" data-anchor="evaluation">Save reading position</button><a href="#packet">Open the reading packet</a></div>
+</article>
+
+<article>
+<h2 id="packet" tabindex="-1">Reading packet</h2>
+<p>Allow about 75–100 minutes for the required sources. The links open in a new tab, and your reading marks stay in this browser.</p>
+<ol class="reading-list">
+<li id="reading-glushko" tabindex="-1"><h3>Glushko · The Discipline of Organizing, 4th ed.</h3>
+<p>Read <a target="_blank" rel="noopener noreferrer" href="https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/The_Discipline_of_Organizing_4e_(Glushko)/01:_Foundations_for_Organizing_Systems/01.1:_The_Discipline_of_Organizing">§1.1 The Discipline of Organizing</a> and <a target="_blank" rel="noopener noreferrer" href="https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/The_Discipline_of_Organizing_4e_(Glushko)/01:_Foundations_for_Organizing_Systems/01.2:_The_Organizing_System_Concept">§1.2 The Organizing System Concept</a>. Write down two interactions your description should support. Open textbook.</p>
+<label><input type="checkbox" data-reading="glushko"> Mark Glushko as read</label></li>
+<li id="reading-ifla" tabindex="-1"><h3>Riva, Le Bœuf, and Žumer · IFLA Library Reference Model</h3>
+<p>Read the <a target="_blank" rel="noopener noreferrer" href="https://www.ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017_rev201712.pdf">public PDF, December 2017 revision</a>. Assignments are chapter 3, Table 3.2, and chapter 4, Table 4.2 entries LRM-E2–E5. Use the table of contents or search the PDF by the entity codes. Explain what changes between “find” and “identify” in the Douglass case.</p>
+<label><input type="checkbox" data-reading="ifla"> Mark IFLA as read</label></li>
+<li id="reading-dcmi" tabindex="-1"><h3>Dublin Core Metadata Initiative · DCMI Metadata Terms</h3>
+<p>Consult the definitions and usage notes for <a target="_blank" rel="noopener noreferrer" href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#terms-issued">issued</a>, <a target="_blank" rel="noopener noreferrer" href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#terms-dateCopyrighted">dateCopyrighted</a>, <a target="_blank" rel="noopener noreferrer" href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#terms-identifier">identifier</a>, and <a target="_blank" rel="noopener noreferrer" href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#terms-source">source</a>. Draft one instruction a local cataloger would need in addition to the definitions. Public specification.</p>
+<label><input type="checkbox" data-reading="dcmi"> Mark DCMI as read</label></li>
+<li id="reading-douglass" tabindex="-1"><h3>Douglass · Narrative of the Life of Frederick Douglass</h3>
+<p>At the Library of Congress, inspect the <a target="_blank" rel="noopener noreferrer" href="https://www.loc.gov/resource/rbc0001.2023gen03386/?sp=10">1845 title page</a>, the <a target="_blank" rel="noopener noreferrer" href="https://tile.loc.gov/storage-services/public/gdc/lhbcb-25385/lhbcb-25385.pdf#page=3">1849 title page</a>, and the <a target="_blank" rel="noopener noreferrer" href="https://tile.loc.gov/storage-services/public/gdc/lhbcb-25385/lhbcb-25385.pdf#page=4">copyright notice in the 1849 scan</a>. Compare these with the Library’s <a target="_blank" rel="noopener noreferrer" href="https://www.loc.gov/collections/frederick-douglass-papers/articles-and-essays/in-his-own-words/">collection guide</a>. Public digitized primary sources and guide.</p>
+<label><input type="checkbox" data-reading="douglass"> Mark Douglass sources as read</label></li>
+</ol>
+<h3>Supplementary reading</h3>
+<p>Read Glushko’s <a target="_blank" rel="noopener noreferrer" href="https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/The_Discipline_of_Organizing_4e_(Glushko)/04:_Resources_in_Organizing_Systems/04.2:_Four_Distinctions_about_Resources">§4.2 Four Distinctions about Resources</a> for a fuller account of granularity and description. Ask when the description becomes an object of study in its own right.</p>
+</article>
+
+<article>
+<h2 id="checks" tabindex="-1">Knowledge checks</h2>
+<p>Choose an answer and check your reasoning. You can try again.</p>
+<form class="check" data-check data-answer="publication" data-explanation="The title page identifies the represented edition as 1849. Keep 1845 as a separate copyright statement and record which pages support the two claims.">
+<fieldset><legend>1. Which evidence supports the publication year of the 1849 edition?</legend>
+<label><input type="radio" name="answer" value="copyright" required> The 1845 copyright notice</label>
+<label><input type="radio" name="answer" value="publication"> The 1849 title-page imprint</label>
+<label><input type="radio" name="answer" value="digitization"> The date the PDF was created</label>
+</fieldset><button>Check answer</button><p role="status" class="check-result"></p></form>
+<form class="check" data-check data-answer="item" data-explanation="A mark unique to one copy describes the item. The edition’s shared publication characteristics apply at the manifestation level.">
+<fieldset><legend>2. A handwritten mark appears in one physical copy. In IFLA’s model, what does that claim describe?</legend>
+<label><input type="radio" name="answer" value="work" required> The work</label>
+<label><input type="radio" name="answer" value="manifestation"> The manifestation</label>
+<label><input type="radio" name="answer" value="item"> The item</label>
+</fieldset><button>Check answer</button><p role="status" class="check-result"></p></form>
+<form class="check" data-check data-answer="identify" data-explanation="The search has already found candidates. Distinguishing the required publication from the other results is the identify task.">
+<fieldset><legend>3. You have results for several editions. Which IFLA task are you performing when you confirm which result represents 1849?</legend>
+<label><input type="radio" name="answer" value="find" required> Find</label>
+<label><input type="radio" name="answer" value="identify"> Identify</label>
+<label><input type="radio" name="answer" value="obtain"> Obtain</label>
+</fieldset><button>Check answer</button><p role="status" class="check-result"></p></form>
+</article>
+
+<article>
+<h2 id="week-exercise" tabindex="-1">Short exercise · The two-date record</h2>
+<p>Allow 30–45 minutes. Use the packet to create two small, traceable records and explain what a reader can do with them.</p>
+<ol>
+<li>Make one record for each print edition. Include title, what the record describes, publication year with an evidence link, and a link a reader can use to inspect the digitized copy. Record the copyright statement where you have evidence for it.</li>
+<li>In 150–250 words, use Glushko and IFLA to explain what you would group and what you would keep distinct. Refer to one DCMI definition and write a local date-entry rule a second describer could follow.</li>
+<li>Check your records against two requests. Find any version using the author and title, then identify the 1849 edition and reach the page that supports its date. Record a gap you found or one design choice that enabled each task.</li>
+</ol>
+<label for="week-response">Your records and explanation</label>
+<textarea id="week-response" rows="10" aria-describedby="week-save-status"></textarea>
+<p class="label" id="week-save-status">Your work saves in this browser.</p>
+<details><summary>Compare your work with the criteria</summary>
+<ul><li>Both publication dates lead to evidence within the correct edition.</li><li>The 1845 notice in the 1849 scan has an explicit meaning and locator.</li><li>Your rule tells a describer what to do when a source has no publication date.</li><li>Your explanation uses the readings and describes the result of both discovery tasks.</li></ul>
+</details>
+<button class="secondary" id="export-week">Export seminar work</button>
 </article>
 </section>
 
@@ -193,6 +261,8 @@ const key = 'independent-scholar-seminar-v1';
 const byId = (id) => document.getElementById(id);
 const sections = ['study', 'notes', 'assignment', 'review'];
 const passages = ['description', 'classification', 'evaluation'];
+const studyAnchors = [...passages, 'packet', 'reading-glushko', 'reading-ifla',
+  'reading-dcmi', 'reading-douglass', 'checks', 'week-exercise'];
 const assignments = {
   schema: {
     title: 'Can another person use your description rules?',
@@ -207,7 +277,7 @@ const assignments = {
     revision: 'Describe what changed in response to feedback.'
   }
 };
-const state = { anchor: '', note: '', notes: [], drafts: {}, assignment: 'schema', submissions: [], feedback: {} };
+const state = { week: { reads: {}, response: '' }, anchor: '', note: '', notes: [], drafts: {}, assignment: 'schema', submissions: [], feedback: {} };
 let storageAvailable = true;
 try { Object.assign(state, JSON.parse(localStorage.getItem(key) || '{}')); }
 catch { storageAvailable = false; }
@@ -356,7 +426,7 @@ function render(shouldFocus = false) {
     renderFeedback(byId('revision-feedback-list'), feedback);
   }
   if (active === 'review') renderReview();
-  if (shouldFocus) (passages.includes(target) ? byId(target) : byId(active).querySelector('h1')).focus();
+  if (shouldFocus) (studyAnchors.includes(target) ? byId(target) : byId(active).querySelector('h1')).focus();
 }
 document.querySelectorAll('[data-anchor]').forEach((button) => button.addEventListener('click', () => {
   state.anchor = button.dataset.anchor;
@@ -476,6 +546,29 @@ function exportWork() {
 }
 byId('export').addEventListener('click', exportWork);
 byId('export-notes').addEventListener('click', exportWork);
+byId('export-week').addEventListener('click', exportWork);
+document.querySelectorAll('[data-reading]').forEach((checkbox) => {
+  checkbox.checked = Boolean(state.week.reads[checkbox.dataset.reading]);
+  checkbox.addEventListener('change', () => {
+    state.week.reads[checkbox.dataset.reading] = checkbox.checked;
+    save();
+  });
+});
+document.querySelectorAll('[data-check]').forEach((form) => {
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const correct = new FormData(form).get('answer') === form.dataset.answer;
+    form.querySelector('.check-result').textContent =
+      (correct ? 'Correct. ' : 'Try again. ') + form.dataset.explanation;
+  });
+});
+byId('week-response').value = state.week.response;
+byId('week-response').addEventListener('input', (event) => {
+  state.week.response = event.target.value;
+  save();
+  byId('week-save-status').textContent = storageAvailable ?
+    'Exercise draft saved in this browser.' : 'Export to keep a copy of your exercise draft.';
+});
 window.addEventListener('hashchange', () => render(true));
 if (!storageAvailable) status('Browser storage is unavailable. Export your work before closing.');
 render(Boolean(location.hash));
