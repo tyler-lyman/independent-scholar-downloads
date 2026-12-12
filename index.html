@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Independent Scholar</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ee;--surface:#fffdf7;--ink:#252c26;--muted:#4e5e52;--line:#c9d0c5;--accent:#264b39;--wash:#e7ede1}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+header{background:#22382c;color:white;padding:.8rem max(1rem,calc((100% - 74rem)/2));font:1.5rem Georgia,serif}
+.layout{display:grid;grid-template-columns:12rem minmax(0,1fr);max-width:76rem;margin:auto;padding:2rem 1rem;gap:2.5rem}
+nav{display:grid;align-content:start;gap:.3rem;border-right:1px solid var(--line);padding-right:1rem}
+nav a{display:flex;align-items:center;min-height:44px;padding:.4rem .65rem}nav a[aria-current]{background:var(--wash);font-weight:700}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.14;font-weight:400;overflow-wrap:anywhere}
+h1{font-size:clamp(2.15rem,5vw,3.85rem);max-width:17ch;margin:.12em 0 .45em}h2{font-size:1.75rem;margin:.35em 0}.reader h3{font-size:1.55rem}
+a{color:var(--accent);text-underline-offset:.2em}.label,small,legend{color:var(--muted)}.label{margin:0;font-size:.92rem}
+.reader,.notebook{max-width:43rem}.reader article{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1rem}
+.reader article p{font:1.17rem/1.65 Georgia,serif}.reader article .label{font:inherit}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+button,.action{font:inherit;display:inline-block;min-height:44px;background:var(--accent);color:white;border:1px solid var(--accent);padding:.5rem .75rem;cursor:pointer;text-decoration:none}
+.secondary{background:transparent;color:var(--accent)}button:hover,.action:hover{filter:brightness(.92)}
+:focus-visible{outline:3px solid #99501f;outline-offset:3px}
+textarea,select{display:block;width:100%;font:inherit;padding:.6rem;margin:.35rem 0 1rem;background:var(--surface);color:var(--ink);border:1px solid #657365}
+textarea{resize:vertical}.workspace{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(15rem,1fr);gap:1.5rem;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);padding:clamp(.85rem,3vw,1.45rem);min-width:0}
+.panel + .panel{margin-top:0}.workspace textarea{min-height:16rem}.workspace form textarea{min-height:7rem}
+.entry,.criterion{border-top:1px solid var(--line);padding:.8rem 0}.entry h3,.criterion h3{margin:.15em 0 .35em}
+.note-text,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}pre{max-height:35rem;overflow:auto}
+details{margin:.8rem 0}summary{cursor:pointer;font-weight:650;padding:.5rem 0}
+dialog{width:min(100% - 2rem,34rem);max-height:85dvh;overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:1.15rem}
+dialog::backdrop{background:#17251dc0}.status{min-height:1.6em;color:var(--muted)}
+@media(max-width:63rem){.workspace{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:43rem){.layout{display:block;padding-top:.45rem}nav{display:flex;flex-wrap:wrap;padding:0 0 .4rem;border:0;border-bottom:1px solid var(--line);gap:.2rem;margin-bottom:1rem}nav a{padding:.35rem .5rem}.reader article p{font-size:1.12rem}}
+@media(max-width:43rem){dialog{width:100%;max-width:none;margin:auto 0 0;border-inline:0;border-bottom:0;padding-bottom:max(1.15rem,env(safe-area-inset-bottom))}}
+</style>
+</head>
+<body>
+<header>The Independent Scholar</header>
+<div class="layout">
+<nav aria-label="Seminar">
+<a href="#study">Read</a><a href="#notes">Notes</a><a href="#assignment">Draft</a><a href="#review">Feedback</a>
+</nav>
+<main>
+<section id="study" class="reader">
+<p class="label">First seminar · Reading</p>
+<h1 tabindex="-1">Organization of Information and Resources</h1>
+<div class="actions"><a id="resume" class="action" hidden>Resume reading</a><a href="#notes">Open notebook</a></div>
+<article>
+<p class="label">Passage 1 of 3</p>
+<h2 id="description" tabindex="-1">What does a description describe?</h2>
+<p>A published teaching, a printed edition, and a passage someone copied into a dated notebook can share words while remaining different resources. An edition adds evidence about a particular publication. The copied passage adds evidence about what a reader encountered and chose to record. A later reflection introduces another authorial act. Giving these resources separate identities allows a reader to follow the chain from reflection to quotation to edition.</p>
+<p>Test the description by giving someone a partial quotation and a date. Can they recover the cited passage and identify where the edition was uncertain? A field earns its place when it supports a task or preserves a distinction you would otherwise lose.</p>
+<div class="actions"><button data-note="description">Add passage note</button><button class="secondary" data-anchor="description">Save reading position</button></div>
+</article>
+<article>
+<p class="label">Passage 2 of 3</p>
+<h2 id="classification" tabindex="-1">What changes when we classify?</h2>
+<p>A shared topic hierarchy can bring scattered items together. It can also erase a distinction when it treats related terms as interchangeable. Imagine two traditions each using a term translated as “attention.” A single heading may help with a broad discovery query. A reader investigating one tradition’s account may need the original term, its scope, and the evidence for any relationship to the other term.</p>
+<p>Compare a shared topic heading with tradition-specific labels and documented links. Use one query that benefits from grouping and one that depends on keeping the labels apart. Explain which results became easier to find, which false matches appeared, and whose terminology the labels represent.</p>
+<div class="actions"><button data-note="classification">Add passage note</button><button class="secondary" data-anchor="classification">Save reading position</button></div>
+</article>
+<article>
+<p class="label">Passage 3 of 3</p>
+<h2 id="evaluation" tabindex="-1">How would you tell if it worked?</h2>
+<p>Write down the records you expect a query to retrieve before you run it. Use both a known-item task, such as locating a passage given its source, and an exploratory task, such as finding related treatments of a concept. Compare the expected and observed results. A missed item may expose a missing relationship, an incomplete description, or a query word the vocabulary never anticipated.</p>
+<p>Explain one error that your preferred scheme still makes. Assign a plausible cause, change one element, and retry the task. Keep both sets of results so someone else can tell what the change accomplished.</p>
+<div class="actions"><button data-note="evaluation">Add passage note</button><button class="secondary" data-anchor="evaluation">Save reading position</button><a href="#assignment">Open the assignment</a></div>
+</article>
+</section>
+
+<section id="notes" class="notebook" hidden>
+<p class="label">First seminar · Notebook</p>
+<h1 tabindex="-1">Reading notes</h1>
+<p id="note-empty">Add a note from a passage to keep a link to its source.</p>
+<div id="note-list"></div>
+<button class="secondary" id="export-notes">Export seminar work</button>
+</section>
+
+<section id="assignment" hidden>
+<p class="label" id="draft-label">Pilot assignment · Brief version 1</p>
+<h1 id="assignment-title" tabindex="-1">Seminar assignments</h1>
+<label for="assignment-choice">Assignment</label><select id="assignment-choice"></select>
+<div class="workspace">
+<div class="panel">
+<label for="draft">Working draft</label><textarea id="draft" rows="14" aria-describedby="draft-status"></textarea>
+<div id="revision-plan" hidden><h2>Revision plan</h2><p id="revision-instructions"></p><label for="revision-memo">Revision memo</label><textarea id="revision-memo" rows="4"></textarea></div>
+<p id="draft-status" class="label">Drafts save on this device.</p>
+<div class="actions"><button id="submit">Save submission snapshot</button><a href="#review">View submission history</a></div>
+</div>
+<aside class="panel" aria-label="Assignment reference">
+<h2>Brief and criteria</h2>
+<div id="brief"></div>
+<div id="revision-feedback" hidden>
+<h2>Feedback on the prior submission</h2><div id="revision-feedback-list"></div>
+</div>
+<details><summary>Passage notes for this draft</summary><div id="draft-notes"></div></details>
+</aside>
+</div>
+</section>
+
+<section id="review" hidden>
+<p class="label">First seminar · Review and revision</p>
+<h1 tabindex="-1">Submission feedback</h1>
+<label for="review-choice">Assignment</label><select id="review-choice"></select>
+<p id="empty">Save a submission snapshot to review the submitted text alongside feedback.</p>
+<div id="review-workspace" class="workspace" hidden>
+<article class="panel">
+<label for="snapshots">Submission version</label><select id="snapshots"></select>
+<p id="snapshot-meta" class="label"></p>
+<pre id="snapshot-text"></pre>
+<div id="saved-memo" hidden><h2>Revision memo</h2><p class="note-text" id="saved-memo-text"></p></div>
+<div class="actions"><button id="revise">Start revision</button><a id="resume-revision" href="#assignment" hidden>Return to current draft</a></div>
+<p id="revision-status" class="label"></p>
+</article>
+<aside class="panel" aria-label="Feedback">
+<h2>Feedback by criterion</h2>
+<details><summary>Assignment rubric</summary><div id="review-rubric"></div></details>
+<p id="feedback-empty">No feedback recorded for this submission.</p>
+<div id="feedback-list"></div>
+<details>
+<summary>Record feedback</summary>
+<form id="feedback-form">
+<label for="reviewer">Feedback source</label>
+<select id="reviewer"><option>Self-review</option><option>External reviewer</option><option>AI-assisted feedback</option></select>
+<label for="criterion">Criterion</label>
+<select id="criterion"></select>
+<div id="score-wrap"><label for="score">Performance level</label>
+<select id="score"><option value="">Comment only</option><option value="1">Full credit (100%)</option><option value=".75">Usable with a material gap (75%)</option><option value=".5">Partial evidence (50%)</option><option value="0">Required evidence absent (0%)</option></select></div>
+<label for="feedback-text">Observation and next step</label><textarea id="feedback-text" required rows="4"></textarea>
+<button>Add feedback to this version</button>
+</form>
+</details>
+</aside>
+</div>
+<p><button class="secondary" id="export">Export seminar work</button></p>
+</section>
+<p id="status" class="status" role="status"></p>
+</main>
+</div>
+
+<dialog id="note-dialog" aria-labelledby="note-title">
+<form id="note-form">
+<h2 id="note-title">Passage note</h2>
+<p id="note-context" class="label"></p>
+<label for="note-kind">Kind of note</label>
+<select id="note-kind"><option>Observation</option><option>Question</option><option>Connection</option></select>
+<label for="note-text">Note</label><textarea id="note-text" rows="4" required autofocus></textarea>
+<div class="actions"><button>Save note</button><button class="secondary" type="button" id="cancel-note">Cancel</button></div>
+</form>
+</dialog>
+<template id="schema-brief">
+<p><strong>Estimated time</strong> 5–7 hours. Design a description schema and test whether someone else can use it.</p>
+<ol>
+<li>Choose nine public or synthetic items, including a work, a specific edition, an excerpt, a dated note, and a later interpretation. Use six to design the schema and hold three back.</li>
+<li>State your scope and two user needs. Define each field’s entity level, requiredness, repeatability, permitted values, treatment of unknowns, and examples. Create six traceable records.</li>
+<li>Using the same source packet, have another person independently describe the three held-out items. Describe them independently yourself and log disagreements item by item. If a reviewer is unavailable, use a delayed second pass without consulting your first records and disclose that it measures your own repeatability.</li>
+</ol>
+<p>Submit the guide, records, paired results, and a 500–750 word argument about two consequential choices.</p>
+<h3>Rubric · 100 points</h3>
+<div class="criterion" data-points="25"><strong>Scope and entity identity</strong><p>Scope supports the stated tasks. Records distinguish a work, edition, excerpt, and interpretation.</p></div>
+<div class="criterion" data-points="25"><strong>Field and value design</strong><p>Rules are actionable, fields suit their entities, and ambiguous or unknown values are handled consistently.</p></div>
+<div class="criterion" data-points="25"><strong>Provenance and reproducibility</strong><p>Records and inputs are traceable, both passes can be inspected, and the disagreement log preserves both results.</p></div>
+<div class="criterion" data-points="25"><strong>Diagnosis and revision</strong><p>Distinguish gaps in the rules from defensible interpretations and use a rerun to support a bounded change.</p></div>
+<p><a href="https://ils.unc.edu/courses/2022_spring/inls520_001/22SP_INLS520-WingetSyllabus.pdf#page=7">UNC descriptive schema precedent</a></p>
+</template>
+<template id="vocabulary-brief">
+<p><strong>Estimated time</strong> 6–8 hours. Compare what two vocabularies communicate and how they affect discovery.</p>
+<ol>
+<li>Choose 12 public or synthetic items on a narrow topic. Build a shared hierarchy and a second scheme with context-specific labels and typed relationships. Include two ambiguous or overlapping concepts and explain your term choices.</li>
+<li>Map items to terms in both schemes. Explain what each scheme highlights or obscures using specific labels and items.</li>
+<li>Set one known-item and two exploratory tasks. Judge relevance for the whole collection before running them. Compare keyword-only, controlled-term, and combined search using explicit matching rules. Record returned IDs, false matches, and omissions. Report precision and recall where defined and explain undefined denominators.</li>
+</ol>
+<p>Submit both schemes, the mapping, and test results. Write a 600–900 word defense of one grouping and one distinction using concrete counterexamples.</p>
+<h3>Rubric · 100 points</h3>
+<div class="criterion" data-points="25"><strong>Vocabulary structure and accountability</strong><p>Both schemes have clear categories, definitions, and defensible relationships that can be applied to actual items.</p></div>
+<div class="criterion" data-points="25"><strong>Interpretation</strong><p>Explain differences in viewpoint and support claims with labels and items.</p></div>
+<div class="criterion" data-points="30"><strong>Evaluation</strong><p>Fixed tasks, prior judgments, and reproducible rules support the reported measures and error analysis.</p></div>
+<div class="criterion" data-points="20"><strong>Argument and revision</strong><p>The defense weighs trade-offs, handles an edge case, and explains what the revision changed.</p></div>
+<p><a href="https://www.valdosta.edu/colleges/education/master-of-library-and-information-science/documents/new-mlis/mlis7110spring2011.pdf#page=5">Valdosta controlled-vocabulary precedent</a></p>
+</template>
+<template id="pilot-brief">
+<p>Select six public or synthetic resources. Include a published work, an edition or excerpt, a dated note, and a later interpretation.</p>
+<ol><li>Design a record schema and subject vocabulary.</li><li>Run one known-item and one exploratory query. Record expected results, actual results, and one failure.</li><li>Defend a contested modeling choice and document your sources and assistance.</li></ol>
+<div class="criterion"><strong>Description and provenance</strong><p>Records distinguish editions, excerpts and interpretations, with retrievable source links.</p></div>
+<div class="criterion"><strong>Retrieval evidence</strong><p>Both tasks report expected and actual results and diagnose a failure.</p></div>
+<div class="criterion"><strong>Design defense</strong><p>The argument explains a trade-off and tests it against a counterexample.</p></div>
+<p class="label">Coursework precedent</p>
+<a href="https://ils.unc.edu/courses/2024_spring/inls520_001/INLS%20520-001.pdf#page=4">UNC INLS 520 syllabus</a>
+</template>
+<script>
+const key = 'independent-scholar-seminar-v1';
+const byId = (id) => document.getElementById(id);
+const sections = ['study', 'notes', 'assignment', 'review'];
+const passages = ['description', 'classification', 'evaluation'];
+const assignments = {
+  schema: {
+    title: 'Can another person use your description rules?',
+    revision: 'Revise one field rule. Rerun it on the three held-out items and one counterexample. Use the memo to explain what improved and what remains ambiguous.'
+  },
+  vocabulary: {
+    title: 'Which differences should the vocabulary preserve?',
+    revision: 'Change one relation or label. Rerun the original tasks and add a transfer query that could reveal a regression. Use the memo to explain a remaining trade-off.'
+  },
+  pilot: {
+    title: 'Describe a small collection (pilot)',
+    revision: 'Describe what changed in response to feedback.'
+  }
+};
+const state = { anchor: '', note: '', notes: [], drafts: {}, assignment: 'schema', submissions: [], feedback: {} };
+let storageAvailable = true;
+try { Object.assign(state, JSON.parse(localStorage.getItem(key) || '{}')); }
+catch { storageAvailable = false; }
+state.submissions.forEach((entry, index) => {
+  entry.id ||= 'original-' + (index + 1);
+  entry.assignment ||= 'pilot';
+});
+if (state.draft || state.parent) {
+  state.drafts.pilot = { text: state.draft || '', parent: state.parent || null, memo: '' };
+}
+delete state.draft;
+delete state.parent;
+if (!assignments[state.assignment]) state.assignment = 'schema';
+if (state.note.trim()) {
+  state.notes.unshift({ id: 'original-note', passage: '', kind: 'Seminar note', text: state.note });
+  delete state.note;
+}
+if (!state.drafts.pilot && !state.submissions.some((entry) => entry.assignment === 'pilot')) delete assignments.pilot;
+if (!assignments[state.assignment]) state.assignment = 'schema';
+const submissions = () => state.submissions.filter((entry) => entry.assignment === state.assignment);
+const draft = () => state.drafts[state.assignment] ||= { text: '', parent: null, memo: '' };
+let selected = submissions().at(-1)?.id;
+let noteTarget;
+let noteTrigger;
+const passageTitle = (id) => passages.includes(id) ? byId(id).textContent : 'Seminar';
+const submissionNumber = (id) => submissions().findIndex((entry) => entry.id === id) + 1;
+const newId = () => crypto.randomUUID?.() || Date.now().toString(36) + Math.random().toString(36).slice(2);
+const status = (message) => { byId('status').textContent = message; };
+function save(message = '') {
+  try { localStorage.setItem(key, JSON.stringify(state)); }
+  catch { storageAvailable = false; }
+  status(storageAvailable ? message : 'Browser storage is unavailable. Export your work before closing.');
+}
+function element(tag, text, className = '') {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  node.className = className;
+  return node;
+}
+function passageLink(id) {
+  const link = element('a', passageTitle(id));
+  link.href = '#' + (id || 'study');
+  return link;
+}
+function renderNotes() {
+  byId('note-empty').hidden = state.notes.length > 0;
+  const draftList = byId('draft-notes');
+  draftList.replaceChildren();
+  const cards = state.notes.map((note) => {
+    const card = element('article', '', 'entry');
+    card.append(element('h3', note.kind), passageLink(note.passage), element('p', note.text, 'note-text'));
+    const edit = element('button', 'Edit note', 'secondary');
+    edit.addEventListener('click', () => openNote(note.passage, note, edit));
+    card.append(edit);
+    const excerpt = element('div', '', 'entry');
+    excerpt.append(passageLink(note.passage), element('p', note.text, 'note-text'));
+    draftList.append(excerpt);
+    return card;
+  });
+  if (!cards.length) draftList.append(element('p', 'No notes saved yet.'));
+  byId('note-list').replaceChildren(...cards);
+}
+function openNote(passage, note, trigger) {
+  noteTarget = { passage, id: note?.id };
+  noteTrigger = trigger;
+  byId('note-title').textContent = note ? 'Edit note' : 'Passage note';
+  byId('note-context').textContent = passageTitle(passage);
+  byId('note-kind').value = note?.kind === 'Seminar note' ? 'Observation' : note?.kind || 'Observation';
+  byId('note-text').value = note?.text || '';
+  byId('note-text').setCustomValidity('');
+  byId('note-dialog').showModal();
+}
+function renderFeedback(target, entries) {
+  target.replaceChildren(...entries.map((entry) => {
+    const item = element('article', '', 'criterion');
+    item.append(element('h3', entry.criterion), element('p', entry.points == null ? entry.reviewer : entry.reviewer + ' · ' + entry.points + ' / ' + entry.maxPoints + ' points', 'label'), element('p', entry.text, 'note-text'));
+    return item;
+  }));
+}
+const brief = () => byId(state.assignment + '-brief').content;
+const criteria = () => [...brief().querySelectorAll('.criterion')];
+function renderBrief() {
+  byId('assignment-title').textContent = assignments[state.assignment].title;
+  byId('brief').replaceChildren(brief().cloneNode(true));
+  renderRubric(byId('brief'));
+  byId('draft').value = draft().text;
+  byId('revision-plan').hidden = !draft().parent;
+  byId('revision-instructions').textContent = assignments[state.assignment].revision;
+  byId('revision-memo').value = draft().memo;
+  byId('draft-status').textContent = storageAvailable ? 'Drafts save on this device.' : 'Export to keep a copy of your draft.';
+}
+function renderRubric(target) {
+  for (const row of target.querySelectorAll('[data-points]')) {
+    row.querySelector('strong').append(' · ' + row.dataset.points + ' points');
+  }
+  if (state.assignment !== 'pilot') target.append(element('p',
+    'Score each criterion at 100% for full evidence, 75% for usable work with a material gap, 50% for partial evidence, or 0% when evidence is absent. Cite the work and give a next step for each criterion below full credit.'));
+}
+function resetFeedback() {
+  byId('feedback-form').reset();
+  byId('feedback-text').setCustomValidity('');
+  byId('criterion').replaceChildren(...criteria().map((row) =>
+    new Option(row.querySelector('strong').textContent, row.querySelector('strong').textContent)));
+  byId('score-wrap').hidden = state.assignment === 'pilot';
+}
+function renderReview() {
+  const snapshot = submissions().find((entry) => entry.id === selected);
+  byId('empty').hidden = Boolean(snapshot);
+  byId('review-workspace').hidden = !snapshot;
+  if (!snapshot) return;
+  byId('snapshots').replaceChildren(...submissions().map((entry, index) =>
+    new Option('Submission ' + (index + 1), entry.id, false, entry.id === selected)));
+  const prior = snapshot.parent ? ' · Revision of submission ' + submissionNumber(snapshot.parent) : '';
+  byId('snapshot-meta').textContent = new Date(snapshot.date).toLocaleString() + ' · Brief version ' + snapshot.version + prior;
+  byId('snapshot-text').textContent = snapshot.text;
+  byId('saved-memo').hidden = !snapshot.memo;
+  byId('saved-memo-text').textContent = snapshot.memo || '';
+  const rubric = byId('review-rubric');
+  rubric.replaceChildren(...criteria().map((row) => row.cloneNode(true)));
+  renderRubric(rubric);
+  const feedback = state.feedback[selected] || [];
+  byId('feedback-empty').hidden = feedback.length > 0;
+  renderFeedback(byId('feedback-list'), feedback);
+  const hasDraft = Boolean(draft().text.trim() || draft().parent);
+  byId('revise').disabled = hasDraft;
+  byId('resume-revision').hidden = !hasDraft;
+  byId('revision-status').textContent = hasDraft ? 'Your current draft is saved in the assignment workspace.' : '';
+}
+function render(shouldFocus = false) {
+  const target = location.hash.slice(1);
+  const active = sections.includes(target) ? target : 'study';
+  for (const section of sections) {
+    byId(section).hidden = section !== active;
+    const link = document.querySelector('nav a[href="#' + section + '"]');
+    if (section === active) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  byId('resume').hidden = !passages.includes(state.anchor);
+  if (!byId('resume').hidden) byId('resume').href = '#' + state.anchor;
+  byId('draft-label').textContent = draft().parent ? 'Revision of submission ' + submissionNumber(draft().parent) + ' · Brief version 1' : 'Brief version 1';
+  if (active === 'notes' || active === 'assignment') renderNotes();
+  if (active === 'assignment') {
+    renderBrief();
+    const feedback = state.feedback[draft().parent] || [];
+    byId('revision-feedback').hidden = feedback.length === 0;
+    renderFeedback(byId('revision-feedback-list'), feedback);
+  }
+  if (active === 'review') renderReview();
+  if (shouldFocus) (passages.includes(target) ? byId(target) : byId(active).querySelector('h1')).focus();
+}
+document.querySelectorAll('[data-anchor]').forEach((button) => button.addEventListener('click', () => {
+  state.anchor = button.dataset.anchor;
+  save('Reading position saved.');
+  render();
+}));
+document.querySelectorAll('[data-note]').forEach((button) => button.addEventListener('click', () =>
+  openNote(button.dataset.note, null, button)));
+byId('note-dialog').addEventListener('close', () => {
+  if (noteTrigger?.isConnected) noteTrigger.focus();
+  else byId('notes').querySelector('h1').focus();
+});
+byId('cancel-note').addEventListener('click', () => byId('note-dialog').close());
+byId('note-text').addEventListener('input', () => byId('note-text').setCustomValidity(''));
+byId('note-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const input = byId('note-text');
+  if (!input.value.trim()) {
+    input.setCustomValidity('Write a note before saving.');
+    input.reportValidity();
+    return;
+  }
+  const entry = { id: noteTarget.id || newId(), passage: noteTarget.passage, kind: byId('note-kind').value, text: input.value.trim() };
+  const index = state.notes.findIndex((note) => note.id === entry.id);
+  if (index < 0) state.notes.push(entry);
+  else state.notes[index] = entry;
+  if (entry.passage) state.anchor = entry.passage;
+  save('Note saved.');
+  byId('note-dialog').close();
+  render();
+});
+for (const id of ['assignment-choice', 'review-choice']) {
+  const choice = byId(id);
+  choice.replaceChildren(...Object.entries(assignments).map(([id, entry]) => new Option(entry.title, id)));
+  choice.value = state.assignment;
+  choice.addEventListener('change', () => {
+    state.assignment = choice.value;
+    byId('assignment-choice').value = byId('review-choice').value = state.assignment;
+    selected = submissions().at(-1)?.id;
+    resetFeedback();
+    save();
+    render();
+  });
+}
+resetFeedback();
+byId('draft').addEventListener('input', (event) => {
+  draft().text = event.target.value;
+  save();
+  byId('draft-status').textContent = storageAvailable ? 'Draft saved on this device.' : 'Export to keep a copy of your draft.';
+});
+byId('revision-memo').addEventListener('input', (event) => {
+  draft().memo = event.target.value;
+  save();
+});
+byId('submit').addEventListener('click', () => {
+  const current = draft();
+  if (!current.text.trim()) {
+    status('Enter a draft before saving a submission.');
+    byId('draft').focus();
+    return;
+  }
+  if (current.parent && state.assignment !== 'pilot' && !current.memo.trim()) {
+    status('Explain what changed in the revision memo.');
+    byId('revision-memo').focus();
+    return;
+  }
+  selected = newId();
+  state.submissions.push({ id: selected, date: new Date().toISOString(), version: 1, assignment: state.assignment, ...current });
+  delete state.drafts[state.assignment];
+  resetFeedback();
+  save('Submission snapshot saved.');
+  location.hash = 'review';
+});
+byId('snapshots').addEventListener('change', (event) => {
+  selected = event.target.value;
+  resetFeedback();
+  renderReview();
+});
+byId('revise').addEventListener('click', () => {
+  const snapshot = submissions().find((entry) => entry.id === selected);
+  if (!snapshot || draft().text.trim() || draft().parent) return;
+  state.drafts[state.assignment] = { parent: selected, text: snapshot.text, memo: '' };
+  save('Revision draft created from the selected submission.');
+  location.hash = 'assignment';
+});
+byId('feedback-text').addEventListener('input', () => byId('feedback-text').setCustomValidity(''));
+byId('feedback-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const input = byId('feedback-text');
+  if (!input.value.trim()) {
+    input.setCustomValidity('Write an observation before recording feedback.');
+    input.reportValidity();
+    return;
+  }
+  const criterion = byId('criterion').value;
+  const maxPoints = Number(criteria().find((row) => row.querySelector('strong').textContent === criterion)?.dataset.points);
+  const level = byId('score').value;
+  const points = level === '' || !maxPoints ? null : maxPoints * Number(level);
+  state.feedback[selected] ||= [];
+  state.feedback[selected].push({ criterion, points, maxPoints: maxPoints || null, reviewer: byId('reviewer').value, text: input.value.trim(), date: new Date().toISOString() });
+  event.target.reset();
+  save('Feedback recorded for this submission.');
+  renderReview();
+});
+function exportWork() {
+  const json = JSON.stringify({ formatVersion: 3, ...state }, null, 2);
+  if (window.ScholarExport) {
+    window.ScholarExport.save(json);
+    return;
+  }
+  const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'independent-scholar-seminar.json';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+byId('export').addEventListener('click', exportWork);
+byId('export-notes').addEventListener('click', exportWork);
+window.addEventListener('hashchange', () => render(true));
+if (!storageAvailable) status('Browser storage is unavailable. Export your work before closing.');
+render(Boolean(location.hash));
+</script>
+</body>
+</html>
